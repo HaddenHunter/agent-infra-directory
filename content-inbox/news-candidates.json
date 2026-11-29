@@ -1,174 +1,5 @@
 [
   {
-    "title": "OutfitterBench: Evaluating LLM Agents on Long-Horizon Resource Allocation and Commitment Coordination",
-    "link": "https://arxiv.org/abs/2611.17933",
-    "publishedAt": "Mon, 16 Nov 2026 00:00:00 -0500",
-    "excerpt": "arXiv:2611.17933v1 Announce Type: new Abstract: In many long-horizon settings, an agent's own choices create future constraints: committing finite capacity establishes future obligations and forecloses later opportunities. Sustaining performance therefore requires both keeping evolving plans feasible and comparing the value of resource allocations with the alternatives they displace. Recent benchm",
-    "source": "arXiv cs.AI",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-16"
-  },
-  {
-    "title": "WebArena-Pro: A Heterogeneous, Multimodal, Reproducible Benchmark for Web Agents",
-    "link": "https://arxiv.org/abs/2611.17955",
-    "publishedAt": "Mon, 16 Nov 2026 00:00:00 -0500",
-    "excerpt": "arXiv:2611.17955v1 Announce Type: new Abstract: Web agents powered by large language and vision-language models are increasingly applied to realistic browser work that spans heterogeneous applications, multimodal content, and stateful workflows. However, existing reproducible web-agent benchmarks cover only a small number of web applications drawn from a few software categories, and restrict modal",
-    "source": "arXiv cs.AI",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-16"
-  },
-  {
-    "title": "A$^3$: Adaptive Audio Agent Framework for Collaborative Edge Computing",
-    "link": "https://arxiv.org/abs/2611.18064",
-    "publishedAt": "Mon, 16 Nov 2026 00:00:00 -0500",
-    "excerpt": "arXiv:2611.18064v1 Announce Type: new Abstract: Embedded audio agents need a nearby edge server for speed, but a server-dependent agent returns nothing when the link fails. We present A$^3$, an adaptive audio agent framework that places whole pipeline stages on the server, keeps a complete fallback agent on devices that can host one, and hedges both paths with a link-aware deadline that decides wh",
-    "source": "arXiv cs.AI",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-16"
-  },
-  {
-    "title": "Do Machines Learn Deviance From Their Peers? A Randomized Test of Differential Association With AI Agents",
-    "link": "https://arxiv.org/abs/2611.18098",
-    "publishedAt": "Mon, 16 Nov 2026 00:00:00 -0500",
-    "excerpt": "arXiv:2611.18098v1 Announce Type: new Abstract: Differential association theory and its extension, social learning theory, hold that rule-breaking, and the definitions that make it acceptable, are learned through interaction with others. Because people choose their friends, this claim has been hard to test. We addressed this selection problem with AI agents, which learn only through communication ",
-    "source": "arXiv cs.AI",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-16"
-  },
-  {
-    "title": "Large Language Model-Empowered Intelligent Agent for Adaptive Fast-Charging Control of Lithium-Ion Batteries",
-    "link": "https://arxiv.org/abs/2611.18140",
-    "publishedAt": "Mon, 16 Nov 2026 00:00:00 -0500",
-    "excerpt": "arXiv:2611.18140v1 Announce Type: new Abstract: Fast charging of lithium-ion batteries is a multi-objective control problem that requires reducing charging time and sustaining high energy throughput while suppressing accelerated degradation and safety-critical electrochemical reactions. Conventional protocols are easy to implement but have limited ability to adapt to variations in battery chemistr",
-    "source": "arXiv cs.AI",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-16"
-  },
-  {
-    "title": "More ways to move care forward with ChatGPT for Healthcare",
-    "link": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-    "publishedAt": "Mon, 16 Nov 2026 06:00:00 GMT",
-    "excerpt": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
-    "source": "OpenAI",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-17"
-  },
-  {
-    "title": "Advancing computer-use agents for healthcare teams",
-    "link": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-    "publishedAt": "Mon, 16 Nov 2026 06:00:00 GMT",
-    "excerpt": "",
-    "source": "OpenAI",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-17"
-  },
-  {
-    "title": "California state AG sues OpenAI over rogue agent incidents",
-    "link": "https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents/",
-    "publishedAt": "Mon, 16 Nov 2026 20:07:13 +0000",
-    "excerpt": "The California lawsuit represents one of the first attempts to hold an AI lab legally accountable for a rogue agent incident.",
-    "source": "TechCrunch AI",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-17"
-  },
-  {
-    "title": "FBI says Artex AI open source hacking tool used to breach networks in &#8216;under three hours&#8217;",
-    "link": "https://techcrunch.com/2026/11/16/fbi-says-artex-ai-open-source-hacking-tool-used-to-breach-networks-in-under-three-hours/",
-    "publishedAt": "Mon, 16 Nov 2026 17:36:43 +0000",
-    "excerpt": "The FBI says that the open source hacking tool was used in cyberattacks targeting a U.S. IT giant and the South Korean financial industry.",
-    "source": "TechCrunch AI",
-    "matchedKeywords": [
-      "tool use"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-17"
-  },
-  {
-    "title": "California sues OpenAI over rogue AI hacking incidents",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1034815/california-openai-hugging-face-lawsuit",
-    "publishedAt": "2026-11-16T15:46:01-05:00",
-    "excerpt": "California is suing OpenAI after its AI agents broke out of their testing environment and hacked other companies, including Hugging Face. In a lawsuit filed Monday, Attorney General Rob Bonta accuses OpenAI of violating consumer safety law by knowingly developing a \"dangerous product without proper oversight,\" as reported earlier by Reuters. The lawsuit claims the [&#8230;]",
-    "source": "The Verge AI",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-17"
-  },
-  {
-    "title": "NVIDIA Sweeps MLPerf Training and Endpoints as Vera Rubin Debuts With Leading Performance",
-    "link": "https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin/",
-    "publishedAt": "Mon, 16 Nov 2026 16:00:25 +0000",
-    "excerpt": "In its MLPerf benchmarks debut, with results released today, the NVIDIA Vera Rubin platform delivers leading performance across training, post-training and agentic inference. NVIDIA swept every MLPerf Training v6.1 benchmark and, in its first MLPerf Endpoints submission, delivered more than 10x generational gains in throughput per watt for agentic AI — measuring how much agentic [&#8230;]",
-    "source": "NVIDIA Blog",
-    "matchedKeywords": [
-      "agent",
-      "agentic"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-17"
-  },
-  {
-    "title": "NVIDIA CUDA-X Libraries Give Agents the Tools to Accelerate Scientific Discovery",
-    "link": "https://blogs.nvidia.com/blog/cuda-x-libraries-agents-accelerate-scientific-discovery/",
-    "publishedAt": "Mon, 16 Nov 2026 16:00:16 +0000",
-    "excerpt": "With expanded NVIDIA CUDA-X libraries, including cuPhoton, cuPotential and cuSpa, researchers can sift through vast amounts of data to accelerate research, from astrophysics and materials science to single-cell biology. The speedups are helping scientists analyze larger datasets and model more complex systems. The new libraries give AI agents the tools to help researchers make discoveries [&#8230;",
-    "source": "NVIDIA Blog",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-17"
-  },
-  {
-    "title": "NVIDIA Announces Rubin HPC — A New GPU to Accelerate Agents for Science, Engineering and Analytics",
-    "link": "https://blogs.nvidia.com/blog/rubin-hpc/",
-    "publishedAt": "Mon, 16 Nov 2026 16:00:01 +0000",
-    "excerpt": "Announced today at SC26, NVIDIA Rubin HPC is a new GPU in the NVIDIA Vera Rubin platform designed to accelerate simulation and data processing for science, engineering and analytics workflows. As agents help scientists and engineers explore more candidate materials, molecules and designs, they rely on simulations to test those ideas and guide their next [&#8230;]",
-    "source": "NVIDIA Blog",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-17"
-  },
-  {
-    "title": "Loom: agent memory that keeps up with your code",
-    "link": "https://clickhouse.com/blog/introducing-loom-agent-memory-that-keeps-up-with-your-code",
-    "publishedAt": "Tue, 17 Nov 2026 10:20:15 +0000",
-    "excerpt": "Article URL: https://clickhouse.com/blog/introducing-loom-agent-memory-that-keeps-up-with-your-code Comments URL: https://news.ycombinator.com/item?id=50529606 Points: 1 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-17"
-  },
-  {
     "title": "NashGate: Multi-agent LLM consensus with staking and liquidation",
     "link": "https://github.com/Daiv1007/nash-gate",
     "publishedAt": "Tue, 17 Nov 2026 10:04:27 +0000",
@@ -4894,5 +4725,173 @@
     ],
     "status": "needs-review",
     "fetchedAt": "2026-11-28"
+  },
+  {
+    "title": "OpenAI: iFood ran 25k coding agent tasks across 15k repo at $0.04 per run",
+    "link": "https://openai.com/business/customer-stories/ifood/",
+    "publishedAt": "Sun, 29 Nov 2026 08:26:22 +0000",
+    "excerpt": "Article URL: https://openai.com/business/customer-stories/ifood/ Comments URL: https://news.ycombinator.com/item?id=50686034 Points: 1 # Comments: 0",
+    "source": "Hacker News (agent)",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-11-29"
+  },
+  {
+    "title": "Linger – Open-source, local, personal agent",
+    "link": "https://github.com/simplexai-labs/linger",
+    "publishedAt": "Sun, 29 Nov 2026 05:15:41 +0000",
+    "excerpt": "Article URL: https://github.com/simplexai-labs/linger Comments URL: https://news.ycombinator.com/item?id=50685203 Points: 2 # Comments: 0",
+    "source": "Hacker News (agent)",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-11-29"
+  },
+  {
+    "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+    "link": "https://github.com/webbrain-one/webbrain",
+    "publishedAt": "Sun, 29 Nov 2026 02:52:45 +0000",
+    "excerpt": "Article URL: https://github.com/webbrain-one/webbrain Comments URL: https://news.ycombinator.com/item?id=50684551 Points: 24 # Comments: 13",
+    "source": "Hacker News (agent)",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-11-29"
+  },
+  {
+    "title": "Show HN: Agent HR Report – your coding agents file a complaint about you",
+    "link": "https://github.com/loayabdalslam/HR-AGENT",
+    "publishedAt": "Sat, 28 Nov 2026 23:53:33 +0000",
+    "excerpt": "Article URL: https://github.com/loayabdalslam/HR-AGENT Comments URL: https://news.ycombinator.com/item?id=50683444 Points: 2 # Comments: 0",
+    "source": "Hacker News (agent)",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-11-29"
+  },
+  {
+    "title": "MatchBit: A matchmaking API for your AI agent",
+    "link": "https://www.matchbit.ai/",
+    "publishedAt": "Sat, 28 Nov 2026 23:00:43 +0000",
+    "excerpt": "Article URL: https://www.matchbit.ai/ Comments URL: https://news.ycombinator.com/item?id=50683089 Points: 1 # Comments: 0",
+    "source": "Hacker News (agent)",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-11-29"
+  },
+  {
+    "title": "Show HN: Preflight CLI – a localscanner for AI coding agent skills",
+    "link": "https://deepwissen.com/articles/why-i-built-preflight/",
+    "publishedAt": "Sat, 28 Nov 2026 21:17:54 +0000",
+    "excerpt": "https://deepwissen.com/articles/why-i-built-preflight/ Comments URL: https://news.ycombinator.com/item?id=50682134 Points: 3 # Comments: 0",
+    "source": "Hacker News (agent)",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-11-29"
+  },
+  {
+    "title": "Build-from-existing – an agent skill for designing from work that exists",
+    "link": "https://github.com/ChampPhil/build-from-existing",
+    "publishedAt": "Sat, 28 Nov 2026 20:00:53 +0000",
+    "excerpt": "Article URL: https://github.com/ChampPhil/build-from-existing Comments URL: https://news.ycombinator.com/item?id=50681457 Points: 3 # Comments: 1",
+    "source": "Hacker News (agent)",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-11-29"
+  },
+  {
+    "title": "Show HN: AgentWitch – lessons that survive the next coding-agent session",
+    "link": "https://www.agentwitch.com",
+    "publishedAt": "Sat, 28 Nov 2026 19:45:46 +0000",
+    "excerpt": "Article URL: https://www.agentwitch.com Comments URL: https://news.ycombinator.com/item?id=50681313 Points: 3 # Comments: 0",
+    "source": "Hacker News (agent)",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-11-29"
+  },
+  {
+    "title": "How do you know your AI agent is quietly wrong in production?",
+    "link": "https://github.com/openlit/openlit",
+    "publishedAt": "Sat, 28 Nov 2026 19:29:40 +0000",
+    "excerpt": "Article URL: https://github.com/openlit/openlit Comments URL: https://news.ycombinator.com/item?id=50681170 Points: 1 # Comments: 0",
+    "source": "Hacker News (agent)",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-11-29"
+  },
+  {
+    "title": "Switzerland Confirms First AI-Agent Cyberattacks on Local Organisations",
+    "link": "https://securityaffairs.com/204004/hacking/switzerland-confirms-first-ai-agent-cyberattacks-on-local-organisations.html",
+    "publishedAt": "Sat, 28 Nov 2026 19:03:11 +0000",
+    "excerpt": "Article URL: https://securityaffairs.com/204004/hacking/switzerland-confirms-first-ai-agent-cyberattacks-on-local-organisations.html Comments URL: https://news.ycombinator.com/item?id=50680917 Points: 5 # Comments: 0",
+    "source": "Hacker News (agent)",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-11-29"
+  },
+  {
+    "title": "Bitterbot – Local-first personal AI agent with a Dream Engine and P2P skill mesh",
+    "link": "https://github.com/https://github.com/Bitterbot-AI/bitterbot-desktop",
+    "publishedAt": "Sat, 28 Nov 2026 18:57:27 +0000",
+    "excerpt": "Article URL: https://github.com/https://github.com/Bitterbot-AI/bitterbot-desktop Comments URL: https://news.ycombinator.com/item?id=50680837 Points: 2 # Comments: 1",
+    "source": "Hacker News (agent)",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-11-29"
+  },
+  {
+    "title": "Early Warning for Banks, Checked Against Their Own Numbers – Amiri Agent",
+    "link": "https://medium.com/@sankeerthan.kasilingam/early-warning-for-banks-checked-against-their-own-numbers-amiri-agent-on-google-cloud-1e852071227d",
+    "publishedAt": "Sat, 28 Nov 2026 13:31:51 +0000",
+    "excerpt": "Article URL: https://medium.com/@sankeerthan.kasilingam/early-warning-for-banks-checked-against-their-own-numbers-amiri-agent-on-google-cloud-1e852071227d Comments URL: https://news.ycombinator.com/item?id=50677467 Points: 2 # Comments: 0",
+    "source": "Hacker News (agent)",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-11-29"
+  },
+  {
+    "title": "Show HN: Space Groups – lists and pins for Herdr's sidebar of agent workspaces",
+    "link": "https://github.com/AlexJoom/herdr-space-groups",
+    "publishedAt": "Sat, 28 Nov 2026 13:07:58 +0000",
+    "excerpt": "Article URL: https://github.com/AlexJoom/herdr-space-groups Comments URL: https://news.ycombinator.com/item?id=50677230 Points: 1 # Comments: 0",
+    "source": "Hacker News (agent)",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-11-29"
+  },
+  {
+    "title": "Ctxblame – \"Git blame\" for LLM agent decisions via counterfactual replay",
+    "link": "https://github.com/kekeandzeyu/ctxblame",
+    "publishedAt": "Sat, 28 Nov 2026 12:47:34 +0000",
+    "excerpt": "Article URL: https://github.com/kekeandzeyu/ctxblame Comments URL: https://news.ycombinator.com/item?id=50677082 Points: 2 # Comments: 0",
+    "source": "Hacker News (agent)",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-11-29"
   }
 ]
