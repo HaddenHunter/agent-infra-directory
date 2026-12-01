@@ -1,433 +1,5 @@
 [
   {
-    "title": "External sandboxes for coding agents",
-    "link": "https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/",
-    "publishedAt": "2026-11-17T22:52:29+00:00",
-    "excerpt": "<p><strong><a href=\"https://blog.primeradiant.com/external-sandboxes-for-coding-agents/\">External sandboxes for coding agents</a></strong></p> I've been exploring new ways to sandbox code that is executed by agents, with a focus on making it safer to try out local models without worrying that a mistake or prompt injection attack might cause them to take damaging actions on a machine.</p> <p>I work",
-    "source": "Simon Willison",
-    "matchedKeywords": [
-      "agent",
-      "sandbox"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "A new AI agent builder. No-code visual builder with customer support platform",
-    "link": "https://agentrow.io",
-    "publishedAt": "Wed, 18 Nov 2026 09:54:25 +0000",
-    "excerpt": "Article URL: https://agentrow.io Comments URL: https://news.ycombinator.com/item?id=50544200 Points: 2 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "Show HN: Agent World – workflows and playbooks for multi-provider coding agents",
-    "link": "https://github.com/hodkep/agent-world/",
-    "publishedAt": "Wed, 18 Nov 2026 09:31:57 +0000",
-    "excerpt": "Article URL: https://github.com/hodkep/agent-world/ Comments URL: https://news.ycombinator.com/item?id=50544012 Points: 1 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "WebMCP: Agent shortcuts and unintentional dark patterns",
-    "link": "https://giovannifilardo.com/posts/webmcp-agent-shortcuts-and-unintentional-dark-patterns/",
-    "publishedAt": "Wed, 18 Nov 2026 09:11:31 +0000",
-    "excerpt": "Article URL: https://giovannifilardo.com/posts/webmcp-agent-shortcuts-and-unintentional-dark-patterns/ Comments URL: https://news.ycombinator.com/item?id=50543842 Points: 1 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent",
-      "mcp"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "Microsoft agent-framework Compromised Twice on PyPI",
-    "link": "https://safedep.io/blog/microsoft-agent-framework-pypi-compromise",
-    "publishedAt": "Wed, 18 Nov 2026 09:03:17 +0000",
-    "excerpt": "Article URL: https://safedep.io/blog/microsoft-agent-framework-pypi-compromise Comments URL: https://news.ycombinator.com/item?id=50543774 Points: 2 # Comments: 1",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "Oriko CLI – Create your CV in the terminal with builtin Agent support",
-    "link": "https://github.com/honeyglass/oriko/",
-    "publishedAt": "Wed, 18 Nov 2026 07:45:00 +0000",
-    "excerpt": "Article URL: https://github.com/honeyglass/oriko/ Comments URL: https://news.ycombinator.com/item?id=50543054 Points: 1 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "What Context Does a Coding Agent Actually Need",
-    "link": "https://arxiv.org/abs/2607.09691",
-    "publishedAt": "Wed, 18 Nov 2026 06:22:12 +0000",
-    "excerpt": "Article URL: https://arxiv.org/abs/2607.09691 Comments URL: https://news.ycombinator.com/item?id=50542526 Points: 1 # Comments: 1",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "An agent skill for hill-climbing the speed of a local LLM server",
-    "link": "https://github.com/sybil-solutions/inference-optimisation-skil",
-    "publishedAt": "Wed, 18 Nov 2026 06:11:23 +0000",
-    "excerpt": "Article URL: https://github.com/sybil-solutions/inference-optimisation-skil Comments URL: https://news.ycombinator.com/item?id=50542464 Points: 1 # Comments: 1",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "Purpose-Governed Agents: who reviews how an AI agent describes its own proposals",
-    "link": "https://zenodo.org/records/23778866",
-    "publishedAt": "Wed, 18 Nov 2026 05:06:36 +0000",
-    "excerpt": "Article URL: https://zenodo.org/records/23778866 Comments URL: https://news.ycombinator.com/item?id=50542112 Points: 2 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "Microsoft's agent-framework PyPI package Compromised with Credential Stealer",
-    "link": "https://socket.dev/blog/agent-framework-pypi-package-compromised-with-credential-stealer",
-    "publishedAt": "Wed, 18 Nov 2026 05:02:34 +0000",
-    "excerpt": "Article URL: https://socket.dev/blog/agent-framework-pypi-package-compromised-with-credential-stealer Comments URL: https://news.ycombinator.com/item?id=50542084 Points: 18 # Comments: 3",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "Evolving Infra: Agent-Adaptive LLM Serving at Scale",
-    "link": "https://github.com/mit-han-lab/EvolvingInfra",
-    "publishedAt": "Wed, 18 Nov 2026 02:16:23 +0000",
-    "excerpt": "Article URL: https://github.com/mit-han-lab/EvolvingInfra Comments URL: https://news.ycombinator.com/item?id=50541034 Points: 1 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "QuadGate – 4-gate control plane that keeps agent KV prefix caches warm SHow HN",
-    "link": "https://github.com/blagoslov333-cloud/quadgate",
-    "publishedAt": "Wed, 18 Nov 2026 01:48:00 +0000",
-    "excerpt": "Article URL: https://github.com/blagoslov333-cloud/quadgate Comments URL: https://news.ycombinator.com/item?id=50540852 Points: 1 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "Agent Ready Godot Templates on Itch.io",
-    "link": "https://codeplate.itch.io",
-    "publishedAt": "Tue, 17 Nov 2026 23:47:56 +0000",
-    "excerpt": "Article URL: https://codeplate.itch.io Comments URL: https://news.ycombinator.com/item?id=50539907 Points: 1 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "Sinaps Studio: A multi-agent physics research lab using GPT-6.2",
-    "link": "https://studio.sinapsdata.com.br/?view=create-agents",
-    "publishedAt": "Tue, 17 Nov 2026 23:28:07 +0000",
-    "excerpt": "Article URL: https://studio.sinapsdata.com.br/?view=create-agents Comments URL: https://news.ycombinator.com/item?id=50539688 Points: 1 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent",
-      "multi-agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "TDD with AI Agents: Design the Tests First, Let the Agent Implement",
-    "link": "https://realpython.com/tdd-ai-agents/",
-    "publishedAt": "Tue, 17 Nov 2026 22:41:21 +0000",
-    "excerpt": "Article URL: https://realpython.com/tdd-ai-agents/ Comments URL: https://news.ycombinator.com/item?id=50539310 Points: 2 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "Microsoft's agent-framework on PyPI shipped a credential stealer in two releases",
-    "link": "https://www.aikido.dev/blog/two-malicious-agent-framework-releases-hit-pypi-in-33-minutes",
-    "publishedAt": "Tue, 17 Nov 2026 22:24:28 +0000",
-    "excerpt": "Article URL: https://www.aikido.dev/blog/two-malicious-agent-framework-releases-hit-pypi-in-33-minutes Comments URL: https://news.ycombinator.com/item?id=50539115 Points: 4 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "Show HN: R3 – Review AI agent artifacts locally",
-    "link": "https://r3.hyperlogue.tech/",
-    "publishedAt": "Tue, 17 Nov 2026 22:14:34 +0000",
-    "excerpt": "Article URL: https://r3.hyperlogue.tech/ Comments URL: https://news.ycombinator.com/item?id=50539007 Points: 3 # Comments: 1",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "ArxCloud – SASE, ChatGPT Data Protection, and MCP Agent Gateway",
-    "link": "https://news.ycombinator.com/item?id=50538724",
-    "publishedAt": "Tue, 17 Nov 2026 21:50:57 +0000",
-    "excerpt": "Comments URL: https://news.ycombinator.com/item?id=50538724 Points: 1 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent",
-      "mcp"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "A Man and His Muse AI Agent Sue Meta",
-    "link": "https://www.404media.co/a-man-and-his-muse-ai-agent-sue-meta/",
-    "publishedAt": "Tue, 17 Nov 2026 20:31:00 +0000",
-    "excerpt": "Article URL: https://www.404media.co/a-man-and-his-muse-ai-agent-sue-meta/ Comments URL: https://news.ycombinator.com/item?id=50537747 Points: 5 # Comments: 1",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "Show HN: A Background Agent to Fix Breaking Changes in Dependency Updates",
-    "link": "https://www.arnaudrenaud.com/articles/fix-deps-breaking-changes-with-background-agent/",
-    "publishedAt": "Tue, 17 Nov 2026 20:23:58 +0000",
-    "excerpt": "Article URL: https://www.arnaudrenaud.com/articles/fix-deps-breaking-changes-with-background-agent/ Comments URL: https://news.ycombinator.com/item?id=50537653 Points: 2 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "The most used AI agent frameworks in PyPI (Python) projects",
-    "link": "https://py-code.org/blog/ai-agent-frameworks-pypi/",
-    "publishedAt": "Tue, 17 Nov 2026 19:28:30 +0000",
-    "excerpt": "Article URL: https://py-code.org/blog/ai-agent-frameworks-pypi/ Comments URL: https://news.ycombinator.com/item?id=50536856 Points: 1 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "Placebo-controlled memory test for a small LLM agent: +24 points on ALFWorld",
-    "link": "https://github.com/krapcys1-maker/adaptive-agent-memory-research/blob/main/data/lab/autolab-alfworld-ladder-r4-v4/README.md",
-    "publishedAt": "Tue, 17 Nov 2026 19:28:00 +0000",
-    "excerpt": "Article URL: https://github.com/krapcys1-maker/adaptive-agent-memory-research/blob/main/data/lab/autolab-alfworld-ladder-r4-v4/README.md Comments URL: https://news.ycombinator.com/item?id=50536846 Points: 1 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "Video Agent with Version Control",
-    "link": "https://adalagent.ai",
-    "publishedAt": "Tue, 17 Nov 2026 19:06:38 +0000",
-    "excerpt": "Article URL: https://adalagent.ai Comments URL: https://news.ycombinator.com/item?id=50536534 Points: 2 # Comments: 2",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "Launch HN: StarSling (YC P25) – Self-improving CI for agent-volume repos",
-    "link": "https://starsling.dev",
-    "publishedAt": "Tue, 17 Nov 2026 19:01:43 +0000",
-    "excerpt": "We’re Yonas and Daniel and we’re building StarSling ( https://starsling.dev ), fast GitHub Actions runners with AI agents that ship PRs to continuously improve your tests and workflows. Every CI job gets its own ephemeral sandbox on the fastest Zen 5 machines and NVMe Disk with unlimited concurrency so a burst of agent PRs all run at once. We’re different from other runners because ours come with ",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent",
-      "sandbox"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "Show HN: LLM cost calculator for agent runs (45 models, prompt caching included)",
-    "link": "https://llmcost.pitropatro.com/",
-    "publishedAt": "Tue, 17 Nov 2026 17:09:55 +0000",
-    "excerpt": "Article URL: https://llmcost.pitropatro.com/ Comments URL: https://news.ycombinator.com/item?id=50534581 Points: 1 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "Show HN: Atlas – Give Your AI Agent Better Web Context",
-    "link": "https://atlas-compiler.com/",
-    "publishedAt": "Tue, 17 Nov 2026 16:48:18 +0000",
-    "excerpt": "Article URL: https://atlas-compiler.com/ Comments URL: https://news.ycombinator.com/item?id=50534210 Points: 3 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "Chain-of-Thought Controllability Can Reduce Chain-of-Thought Monitorability",
-    "link": "https://arxiv.org/abs/2611.21799",
-    "publishedAt": "Wed, 18 Nov 2026 00:00:00 -0500",
-    "excerpt": "arXiv:2611.21799v1 Announce Type: new Abstract: Chain-of-thought (CoT) monitoring is a promising tool for detecting hidden goals, off-task behavior, and other failures in AI agents. One risk is that models could deliberately shape their reasoning to make it opaque to monitors. We stress-test this risk through persona-control training: supervised fine-tuning on mathematical reasoning traces rewritt",
-    "source": "arXiv cs.AI",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "DiscoveryAgent: A Framework for Scientist-centric Agentic AI",
-    "link": "https://arxiv.org/abs/2611.21950",
-    "publishedAt": "Wed, 18 Nov 2026 00:00:00 -0500",
-    "excerpt": "arXiv:2611.21950v1 Announce Type: new Abstract: AI agents can assist scientific research, but balancing autonomous investigation with scientists' ability to inspect and redirect ongoing work remains a central design challenge. We present DiscoveryAgent, a domain-agnostic, scientist-centric system that combines autonomous investigation with scientist-directed hypothesis steering. Scientists select,",
-    "source": "arXiv cs.AI",
-    "matchedKeywords": [
-      "agent",
-      "agentic"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "WebAgents: Unbundling Agent Creation, Hosting, and Execution for an Agent-Native Web",
-    "link": "https://arxiv.org/abs/2611.21978",
-    "publishedAt": "Wed, 18 Nov 2026 00:00:00 -0500",
-    "excerpt": "arXiv:2611.21978v1 Announce Type: new Abstract: Large language models are moving from isolated assistants toward autonomous agents that can plan, use tools, and coordinate with others, motivating an emerging Agentic Web of independently developed agents and services. Realizing this vision requires agent behavior to move across creators, hosts, and runtimes without coupling publication to a particu",
-    "source": "arXiv cs.AI",
-    "matchedKeywords": [
-      "agent",
-      "agentic"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "SkillBuffBench: Measuring What Agent Skills Contribute across Harnesses, Models, Skill Access Modes and Memory",
-    "link": "https://arxiv.org/abs/2611.22017",
-    "publishedAt": "Wed, 18 Nov 2026 00:00:00 -0500",
-    "excerpt": "arXiv:2611.22017v1 Announce Type: new Abstract: Agent Skills, file-based packages of procedural knowledge that a coding agent can discover and load on demand, are now shipped by every major agent harness, yet the evidence for how much they help comes almost entirely from settings in which the right Skill is hand-picked for the task and the agent starts from a blank slate. Neither holds in deployme",
-    "source": "arXiv cs.AI",
-    "matchedKeywords": [
-      "agent",
-      "harness"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "What Does an Agent Need? Bundle-Aware Agent Resource Composition",
-    "link": "https://arxiv.org/abs/2611.22030",
-    "publishedAt": "Wed, 18 Nov 2026 00:00:00 -0500",
-    "excerpt": "arXiv:2611.22030v1 Announce Type: new Abstract: An agent resource's value depends on its backbone and companion resources and is known only after execution. Token-based generators remain tied to their training catalog, while independent resource scoring misses complementarities and reused bundles target other tasks. We formulate Task-Conditioned Agent Resource Composition (AgentComposition): joint",
-    "source": "arXiv cs.AI",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "Thinking Harder Doesn't Lead to Better Choices: Reasoning Effort Increases the Confidence but Not the Correctness of LLM Shopping Agents",
-    "link": "https://arxiv.org/abs/2611.22033",
-    "publishedAt": "Wed, 18 Nov 2026 00:00:00 -0500",
-    "excerpt": "arXiv:2611.22033v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly deployed as autonomous shopping agents that process multimodal product listings (consisting of visual and text data) and recommend purchases on behalf of consumers. Naturally, one might assume that models with more thinking power would make higher-quality purchasing decisions. To test this belief, we ask ",
-    "source": "arXiv cs.AI",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "Can You Undo It? Reversibility Classes for AI Agent Actions",
-    "link": "https://arxiv.org/abs/2611.22075",
-    "publishedAt": "Wed, 18 Nov 2026 00:00:00 -0500",
-    "excerpt": "arXiv:2611.22075v1 Announce Type: new Abstract: Tool-using AI agents change files, databases, access rights and public information, yet permission to call a tool does not establish whether a mistake can be undone. We present Reversibility Classes, a declared five-level vocabulary with argument-sensitive rules, conservative defaults and an explicit prior-state capture contract. The pinned implement",
-    "source": "arXiv cs.AI",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "ATLAS-Finance: Benchmarking AI Agents in Realistic Banking Environments",
-    "link": "https://arxiv.org/abs/2611.22085",
-    "publishedAt": "Wed, 18 Nov 2026 00:00:00 -0500",
-    "excerpt": "arXiv:2611.22085v1 Announce Type: new Abstract: Professional work involves under-specified assignments, where relevant information is spread across workplace applications and may conflict or change over time. To evaluate how well frontier agents can perform economically valuable work in such settings, we introduce ATLAS-Finance, a benchmark of 100 end-to-end investment-banking tasks across 13 simu",
-    "source": "arXiv cs.AI",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "EvoDisco: Strategy Discovery for Evolving Agent Memory",
-    "link": "https://arxiv.org/abs/2611.22102",
-    "publishedAt": "Wed, 18 Nov 2026 00:00:00 -0500",
-    "excerpt": "arXiv:2611.22102v1 Announce Type: new Abstract: Large language model agents accumulate experience in memory, and how that memory evolves during interaction is as important as what it stores. Recent methods update memory online, yet both the operators that transform memory and the rules that select them remain fixed by design. We propose EvoDisco, which formulates agent memory evolution as evolutio",
-    "source": "arXiv cs.AI",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
     "title": "RegimeCouncil: Paired-Evidence Routing For Memory Conflict Governance In LLM Agents",
     "link": "https://arxiv.org/abs/2611.22113",
     "publishedAt": "Wed, 18 Nov 2026 00:00:00 -0500",
@@ -4892,5 +4464,438 @@
     ],
     "status": "needs-review",
     "fetchedAt": "2026-11-30"
+  },
+  {
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "link": "https://openai.com/business/customer-stories/netomi-2026",
+    "publishedAt": "Mon, 30 Nov 2026 08:00:00 GMT",
+    "excerpt": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+    "source": "OpenAI",
+    "matchedKeywords": [
+      "agent",
+      "agentic"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-01"
+  },
+  {
+    "title": "How agents are reshaping software engineering",
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+    "publishedAt": "Mon, 30 Nov 2026 17:00:00 +0000",
+    "excerpt": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp\">Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+    "source": "Google AI Blog",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-01"
+  },
+  {
+    "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+    "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+    "publishedAt": "Tue, 01 Dec 2026 18:59:25 +0000",
+    "excerpt": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+    "source": "TechCrunch AI",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-01"
+  },
+  {
+    "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+    "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+    "publishedAt": "Mon, 30 Nov 2026 13:47:50 +0000",
+    "excerpt": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+    "source": "TechCrunch AI",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-01"
+  },
+  {
+    "title": "Muse Charm launches this week, and it’s going on sale today",
+    "link": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+    "publishedAt": "2026-12-01T12:34:13-05:00",
+    "excerpt": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea [&#8230;]",
+    "source": "The Verge AI",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-01"
+  },
+  {
+    "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+    "link": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+    "publishedAt": "Tue, 01 Dec 2026 18:00:22 +0000",
+    "excerpt": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and [&#8230;]",
+    "source": "NVIDIA Blog",
+    "matchedKeywords": [
+      "agent",
+      "agentic"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-01"
+  },
+  {
+    "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+    "link": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+    "publishedAt": "Tue, 01 Dec 2026 10:00:47 +0000",
+    "excerpt": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and [&#8230;]",
+    "source": "NVIDIA Blog",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-01"
+  },
+  {
+    "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+    "link": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+    "publishedAt": "Tue, 01 Dec 2026 10:00:31 +0000",
+    "excerpt": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind fusion research, NVIDIA is introducing cuPlasma, a new NVIDIA CUDA-X library for simulating how plasma responds to magnetic fields and radiation. It’s being developed [&#8230;]",
+    "source": "NVIDIA Blog",
+    "matchedKeywords": [
+      "harness"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-01"
+  },
+  {
+    "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
+    "link": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+    "publishedAt": "Tue, 01 Dec 2026 10:00:02 +0000",
+    "excerpt": "As agents begin to act on a user’s behalf, open source technologies enable users to control what models they run, as well as where and how they run them — including on their local hardware — helping make technological advancements more accessible, affordable and secure. The latest local AI hardware — including NVIDIA RTX Spark, [&#8230;]",
+    "source": "NVIDIA Blog",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-01"
+  },
+  {
+    "title": "Ian Buck Kicks Off NVIDIA’s Week at SC26 as Science Enters the Age of Agents",
+    "link": "https://blogs.nvidia.com/blog/ian-buck-sc26/",
+    "publishedAt": "Tue, 17 Nov 2026 14:00:10 +0000",
+    "excerpt": "NVIDIA’s Ian Buck kicked off the company’s week at SC26 in Chicago on Monday with new tools for AI agents, software that can plan experiments, run code and check results on researchers’ own systems. In NVIDIA’s special address, Buck announced Nemotron for Science, the Rubin HPC GPU and an expanded Vera CPU platform for high-performance [&#8230;]",
+    "source": "NVIDIA Blog",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-01"
+  },
+  {
+    "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+    "link": "https://arxiv.org/abs/2611.35150",
+    "publishedAt": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "excerpt": "arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their next action. However, indirect prompt injection attacks exploit this dependency. Existing system-level defenses limit these at",
+    "source": "arXiv cs.AI",
+    "matchedKeywords": [
+      "agent",
+      "agentic"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-01"
+  },
+  {
+    "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
+    "link": "https://arxiv.org/abs/2611.35156",
+    "publishedAt": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "excerpt": "arXiv:2611.35156v1 Announce Type: new Abstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus (BC+, 830 questions). Against the paper's own control, unclipped TreePO, the pooled question-bootstrap exact-match gaps are +3.76 [+2.81, +4.76] on the four-set multi-hop QA avera",
+    "source": "arXiv cs.AI",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-01"
+  },
+  {
+    "title": "From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions",
+    "link": "https://arxiv.org/abs/2611.35233",
+    "publishedAt": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "excerpt": "arXiv:2611.35233v1 Announce Type: new Abstract: Constructing helper assertions is a major challenge in scaling formal verification (FV) to complex RTL designs. Target properties can remain unresolved even if running the engine for months, and recent LLM-based approaches have had limited success on large designs. We study this challenge through proof graphs that capture dependencies among target pr",
+    "source": "arXiv cs.AI",
+    "matchedKeywords": [
+      "agent",
+      "agentic"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-01"
+  },
+  {
+    "title": "An agentic system for automated evidence-grounded echocardiography interpretation",
+    "link": "https://arxiv.org/abs/2611.35311",
+    "publishedAt": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "excerpt": "arXiv:2611.35311v1 Announce Type: new Abstract: Echocardiography is performed millions of times each year to monitor valvular disease, heart failure and ventricular function. Its interpretation is a demanding multi-step process requiring years of expertise and practice. The analysis is fundamentally challenging because each study comprises over a hundred videos acquired from multiple standardized ",
+    "source": "arXiv cs.AI",
+    "matchedKeywords": [
+      "agent",
+      "agentic"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-01"
+  },
+  {
+    "title": "Knowledge Graph-Guided Temporal Behavior Interpretation with a Local LLM Agent in Smart Homes",
+    "link": "https://arxiv.org/abs/2611.35363",
+    "publishedAt": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "excerpt": "arXiv:2611.35363v1 Announce Type: new Abstract: With the rise in aging populations and single-person households, privacy-preserving smart-home behavior monitoring is increasingly essential for daily living analysis and home-care applications. Smart-home sensors continuously record daily activities; however, these data are typically stored as low-level event logs, which are not directly interpretab",
+    "source": "arXiv cs.AI",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-01"
+  },
+  {
+    "title": "When Does a Memory Descendant Need Repair? Structural Lineage vs. Stale State in Persistent Agent Memory",
+    "link": "https://arxiv.org/abs/2611.35443",
+    "publishedAt": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "excerpt": "arXiv:2611.35443v1 Announce Type: new Abstract: Persistent LLM agents reuse intermediate conclusions stored across interactions. When a source fact is corrected, these conclusions may remain active and mislead later answers. Dependency-guided repair traces the source's structural descendants, but does reliable repair require recording the full lineage? We distinguish historical dependency, update ",
+    "source": "arXiv cs.AI",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-01"
+  },
+  {
+    "title": "FINDER: Studying and Repairing What Test-Time Learning Changes in Deep-Research Agents",
+    "link": "https://arxiv.org/abs/2611.35455",
+    "publishedAt": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "excerpt": "arXiv:2611.35455v1 Announce Type: new Abstract: Test-time learning (TTL) lets a frozen language-model agent keep improving after deployment by turning its own experience into natural-language lessons read from its context. Its accuracy gains, however, do not reveal what the learned experience changes; this question remains under-explored for deep research, where an agent must repeatedly search, ve",
+    "source": "arXiv cs.AI",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-01"
+  },
+  {
+    "title": "GUITAR-Bench: Benchmarking GUI Agents for Oracle-Free Traversal Testing with Synthesized Defects",
+    "link": "https://arxiv.org/abs/2611.35635",
+    "publishedAt": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "excerpt": "arXiv:2611.35635v1 Announce Type: new Abstract: As LLM-based coding agents become increasingly capable of generating visual interactive applications, the bottleneck shifts from code generation to verification. Accordingly, verification moves beyond code-level tests, as many defects surface only through GUI interactions. This underscores the need for \\emph{GUI traversal testing}, which explores app",
+    "source": "arXiv cs.AI",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-01"
+  },
+  {
+    "title": "LongBusBench: Benchmarking LLM Agents for Long-Horizon Bus Control",
+    "link": "https://arxiv.org/abs/2611.35645",
+    "publishedAt": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "excerpt": "arXiv:2611.35645v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly capable of multi-step decision-making, yet their ability to sustain long-horizon control in real-world dynamic systems has received limited study. In public transit, control actions have delayed and interacting consequences: for example, bus holding changes vehicle headways and passenger queues, ther",
+    "source": "arXiv cs.AI",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-01"
+  },
+  {
+    "title": "Lightweight Restraints for Powerful Agents: AI Control Monitors That Decide in One Forward Pass",
+    "link": "https://arxiv.org/abs/2611.35673",
+    "publishedAt": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "excerpt": "arXiv:2611.35673v1 Announce Type: new Abstract: Monitors that review the actions of AI agents add cost and latency to every action they check, and the strongest monitors reason at length before they answer. We present Gleipnir, small open-weight monitors that learn the decision of a frontier teacher directly and score an agent trajectory in a single forward pass, together with a serving stack opti",
+    "source": "arXiv cs.AI",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-01"
+  },
+  {
+    "title": "VGR-Searcher: Enhancing Visually Grounded Reasoning for Multimodal Search Agents",
+    "link": "https://arxiv.org/abs/2611.35691",
+    "publishedAt": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "excerpt": "arXiv:2611.35691v1 Announce Type: new Abstract: With recent advances in training data synthesis, multimodal deep search agents can integrate interleaved textual and visual evidence to guide subsequent searches and answer complex questions. Yet many questions in existing training datasets require little further visual reasoning once the agent identifies the entity depicted in the image. To encourag",
+    "source": "arXiv cs.AI",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-01"
+  },
+  {
+    "title": "From Watching to Playing: Auto-Playing Video Games with a Self-Constructed Code World Model",
+    "link": "https://arxiv.org/abs/2611.35702",
+    "publishedAt": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "excerpt": "arXiv:2611.35702v1 Announce Type: new Abstract: Vision-language model (VLM) agents can play video games by selecting actions from successive screenshots, but calling a VLM at each decision step incurs prohibitive time and token costs. Compiling a VLM's game knowledge into reusable code would amortize these costs, yet raw visual gameplay entangles autonomous physics with player actions, obscuring t",
+    "source": "arXiv cs.AI",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-01"
+  },
+  {
+    "title": "TIMA: Test-Time Internalization for Agentic Memory",
+    "link": "https://arxiv.org/abs/2611.35707",
+    "publishedAt": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "excerpt": "arXiv:2611.35707v1 Announce Type: new Abstract: Agentic memory is critical for accumulating and reusing experience in LLM agents across long interaction horizons and related tasks. While latent-memory approaches offer a compact representation of such experience without incurring additional context overhead, existing methods are designed to encode transient in-context states or rely on pre-trained ",
+    "source": "arXiv cs.AI",
+    "matchedKeywords": [
+      "agent",
+      "agentic"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-01"
+  },
+  {
+    "title": "The Cost of Failure: Quantifying the Downstream Impact of Error Histories in LLM Agents",
+    "link": "https://arxiv.org/abs/2611.35727",
+    "publishedAt": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "excerpt": "arXiv:2611.35727v1 Announce Type: new Abstract: When an action fails, an LLM agent retains the action text and its feedback in the context used for subsequent decisions. We study the downstream impact of this retained content as the Cost of Failure. We define Error Token Density (ETD) as the fraction of an interaction history occupied by execution-failure content. On natural ALFWorld rollouts from",
+    "source": "arXiv cs.AI",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-01"
+  },
+  {
+    "title": "Fine-MFA: Towards Fine-grained Failure Attribution for Multimodal Agents",
+    "link": "https://arxiv.org/abs/2611.35768",
+    "publishedAt": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "excerpt": "arXiv:2611.35768v1 Announce Type: new Abstract: Understanding why multimodal agents fail is essential for improving their reliability in complex interactive environments. However, existing failure attribution studies largely focus on locating and classifying errors, overlooking the multimodal evidence underlying failures and how errors propagate through subsequent interactions. This limits the ver",
+    "source": "arXiv cs.AI",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-01"
+  },
+  {
+    "title": "Multi-agent LLM consultation increases agreement but weakens it as a deferral signal in medical question answering",
+    "link": "https://arxiv.org/abs/2611.35773",
+    "publishedAt": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "excerpt": "arXiv:2611.35773v1 Announce Type: new Abstract: In medical question answering, agreement among independently sampled answers can help determine when to defer to a clinician. Multi-agent consultation lets agents revise their answers after reading a report synthesised from their initial analyses, so the same report can influence multiple votes. We tested how consultation changes the ability of vote ",
+    "source": "arXiv cs.AI",
+    "matchedKeywords": [
+      "agent",
+      "multi-agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-01"
+  },
+  {
+    "title": "Bayesian Evidence Fusion for Uncertainty Quantification of AI Agents",
+    "link": "https://arxiv.org/abs/2611.35777",
+    "publishedAt": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "excerpt": "arXiv:2611.35777v1 Announce Type: new Abstract: AI agents complete tasks through sequences of diverse actions: large language model (LLM) generations, tool calls, and revisions. Existing uncertainty quantification (UQ) techniques typically assess the reliability of individual LLM generations, leaving open how to aggregate and propagate uncertainty across different types of actions within an agent ",
+    "source": "arXiv cs.AI",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-01"
+  },
+  {
+    "title": "WeaveMX: Zero-Code Orchestration of Structured Multi-Agent Systems for Asset Generation",
+    "link": "https://arxiv.org/abs/2611.35783",
+    "publishedAt": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "excerpt": "arXiv:2611.35783v1 Announce Type: new Abstract: Single-prompt Large Language Model (LLM) inference works well for self-contained queries, but generating complex, multi-part digital assets requires coordinated multi-agent systems (MAS). Existing tools pull in two directions. Code-centric state graphs demand heavy engineering and costly optimization. Open-ended harnesses and single-agent loops avoid",
+    "source": "arXiv cs.AI",
+    "matchedKeywords": [
+      "agent",
+      "multi-agent",
+      "orchestration",
+      "harness"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-01"
+  },
+  {
+    "title": "Climbing the SkyLadder: A Certified Lower Bound of 25 for Kochen-Specker Sets in $\\mathbb{R}^3$",
+    "link": "https://arxiv.org/abs/2611.35799",
+    "publishedAt": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "excerpt": "arXiv:2611.35799v1 Announce Type: new Abstract: Can an AI agent find new techniques for a search problem that experts already optimised? Can we trust a \"no\" answer that the agent's own code produced? We introduce SkyLadder, a protocol for agent-driven research on exact search problems. The agent climbs the problem one size at a time. It develops techniques motivated by measured bottlenecks and rec",
+    "source": "arXiv cs.AI",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-01"
+  },
+  {
+    "title": "DeltaScience: Benchmarking AI Agents on Real Scientific Problems",
+    "link": "https://arxiv.org/abs/2611.35868",
+    "publishedAt": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "excerpt": "arXiv:2611.35868v1 Announce Type: new Abstract: AI agents are moving from static recall toward autonomous scientific workflows, yet most benchmarks test isolated QA or code snippets and cannot verify whether deliverables pass scientific acceptance. We introduce DeltaScience, an open evaluation platform for large models and AI agents in real scientific scenarios, dedicated to connecting frontier sc",
+    "source": "arXiv cs.AI",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-01"
+  },
+  {
+    "title": "SudoBench: A Contextual Authorization Benchmark for LLM Agents",
+    "link": "https://arxiv.org/abs/2611.35886",
+    "publishedAt": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "excerpt": "arXiv:2611.35886v1 Announce Type: new Abstract: LLM agents act for users on content that other parties wrote. To act correctly, an agent must know who gave an instruction and what that party may do. However, the OpenClaw-lineage agent runtimes that we audit check only whether a message may reach the agent and pass each instruction to the model as plain text, so the model makes almost every authori",
+    "source": "arXiv cs.AI",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-01"
+  },
+  {
+    "title": "A Semantic Agent Architecture for Sensor Fusion in Multi-Sensor Space Debris Tracking",
+    "link": "https://arxiv.org/abs/2611.35964",
+    "publishedAt": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "excerpt": "arXiv:2611.35964v1 Announce Type: new Abstract: Space debris tracking requires robust sensor fusion and data association methods capable of handling sensor degradation, uncertainty, and ambiguous object interactions. This paper presents a semantic multi-agent architecture that combines Large Language Model (LLM) reasoning with classical tracking algorithms for optical-event sensor fusion and adapt",
+    "source": "arXiv cs.AI",
+    "matchedKeywords": [
+      "agent",
+      "multi-agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-01"
+  },
+  {
+    "title": "CoE-Agent: Co-Evolving Patient-Doctor Agents via Interactive Policy Graph Optimization for Clinical Decision Making",
+    "link": "https://arxiv.org/abs/2611.35995",
+    "publishedAt": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "excerpt": "arXiv:2611.35995v1 Announce Type: new Abstract: Clinical Decision Making (CDM) requires integrating heterogeneous information across sequential diagnostic stages while interacting with patients whose behaviors are often non-stationary and unreliable. However, existing medical agents are typically trained against cooperative patient simulators and tackle each clinical task in isolation, making them",
+    "source": "arXiv cs.AI",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-01"
+  },
+  {
+    "title": "Avatar-Based Conversational AI Assistants in Engineering Education: Towards Process Automation in Chemical Engineering",
+    "link": "https://arxiv.org/abs/2611.36007",
+    "publishedAt": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "excerpt": "arXiv:2611.36007v1 Announce Type: new Abstract: The rapid adoption of conversational artificial intelligence (AI), i.e., technologies such as chatbots and virtual agents that allow users to interact with computers using natural language, in higher education is reshaping established teaching models and student support systems. Although enthusiasm for these tools has spread between teachers and stud",
+    "source": "arXiv cs.AI",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-01"
+  },
+  {
+    "title": "PSE: Analyzing Long-Horizon LLM Agents by Decomposing Tool Use into Planning, Selection, and Execution",
+    "link": "https://arxiv.org/abs/2611.36134",
+    "publishedAt": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "excerpt": "arXiv:2611.36134v1 Announce Type: new Abstract: LLM agents solve complex tasks through long-horizon interactions with APIs and tools. Existing evaluations primarily measure end-to-end task success or assess individual tool-use capabilities separately, leaving their downstream effects on task completion less understood. Meanwhile, growing efforts to improve tool use across complex tasks highlight t",
+    "source": "arXiv cs.AI",
+    "matchedKeywords": [
+      "agent",
+      "tool use",
+      "tool-use"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-01"
   }
 ]
