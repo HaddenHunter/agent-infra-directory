@@ -1,94 +1,5 @@
 [
   {
-    "title": "RegimeCouncil: Paired-Evidence Routing For Memory Conflict Governance In LLM Agents",
-    "link": "https://arxiv.org/abs/2611.22113",
-    "publishedAt": "Wed, 18 Nov 2026 00:00:00 -0500",
-    "excerpt": "arXiv:2611.22113v1 Announce Type: new Abstract: Language agents rely on long-term memory to personalize responses across extended interactions, yet stored facts quietly go stale as the world changes, and an agent often learns that using memory hurt only through delayed feedback after acting on an outdated record. Before the memory store is updated, how far should that negative feedback propagate: ",
-    "source": "arXiv cs.AI",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "TeleChat to Xing4: Advancing Frontier Agentic Models on Domestic Chips and Frameworks",
-    "link": "https://arxiv.org/abs/2611.22115",
-    "publishedAt": "Wed, 18 Nov 2026 00:00:00 -0500",
-    "excerpt": "arXiv:2611.22115v1 Announce Type: new Abstract: We present Xing 4, a series of large language models that extends the TeleChat lineage through coordinated advances in model architecture and training infrastructure on Ascend. This report describes the design principles and systems engineering behind the series, spanning architecture selection, large-scale pretraining, and reasoning and agentic post",
-    "source": "arXiv cs.AI",
-    "matchedKeywords": [
-      "agent",
-      "agentic"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "Big Brains, Tiny Board: Pupavision, an Agentic Physical AI Instrument for Monitoring Drosophila Pupariation and Lifecycle Transitions",
-    "link": "https://arxiv.org/abs/2611.22136",
-    "publishedAt": "Wed, 18 Nov 2026 00:00:00 -0500",
-    "excerpt": "arXiv:2611.22136v1 Announce Type: new Abstract: Many biology experiments are limited by the availability and ease of use of instruments that monitor and record them. For example, the timing of pupariation in the fruit fly Drosophila melanogaster, a widely used model organism, can provide biologically relevant information about growth regulation and is often recorded manually. Here, we present Pupa",
-    "source": "arXiv cs.AI",
-    "matchedKeywords": [
-      "agent",
-      "agentic"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "Long-Context Generation Is a Sampling Problem (When You Turn Up the Heat)",
-    "link": "https://arxiv.org/abs/2611.22148",
-    "publishedAt": "Wed, 18 Nov 2026 00:00:00 -0500",
-    "excerpt": "arXiv:2611.22148v1 Announce Type: new Abstract: Open-weight language models are widely observed to get worse the longer they generate. Often, attempts to fix this involve more training. At high temperature, The sampler, i.e. the rule that picks the next token out of the model's probabilities, decides whether long and agentic generation survives and/or thrives. We test 29 open-weight models from 1B",
-    "source": "arXiv cs.AI",
-    "matchedKeywords": [
-      "agent",
-      "agentic"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "Not All Evidence Is Admissible: Evidence Governance for Tool-Augmented Medical Agents",
-    "link": "https://arxiv.org/abs/2611.22169",
-    "publishedAt": "Wed, 18 Nov 2026 00:00:00 -0500",
-    "excerpt": "arXiv:2611.22169v1 Announce Type: new Abstract: Tool-augmented medical agents treat whatever their tools return as evidence. We show that this default is costly: medical tools fail silently, and a frozen reasoner cannot ignore what enters its context, so many cases it would have answered correctly are flipped to wrong once tool outputs are added. We call this evidence hijacking. $\\mathcal{V}$-info",
-    "source": "arXiv cs.AI",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "Readie: Low-Latency Code Sandboxes for AI Agents",
-    "link": "https://arxiv.org/abs/2611.22171",
-    "publishedAt": "Wed, 18 Nov 2026 00:00:00 -0500",
-    "excerpt": "arXiv:2611.22171v1 Announce Type: new Abstract: From quantitative research to personal assistance, AI agents act by iteratively generating and executing code. To decouple the agent harness from code execution, many agents offload execution to dedicated systems called code sandboxes. However, existing code sandboxes suffer from slow startup. Whether they rely on custom snapshots or a single fat ima",
-    "source": "arXiv cs.AI",
-    "matchedKeywords": [
-      "agent",
-      "sandbox",
-      "harness"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "The Only Edge Was Memorized in Training: LLM Trading Agents Around Earnings and Bad News",
-    "link": "https://arxiv.org/abs/2611.22177",
-    "publishedAt": "Wed, 18 Nov 2026 00:00:00 -0500",
-    "excerpt": "arXiv:2611.22177v1 Announce Type: new Abstract: Large language model (LLM) trading agents are tested on news, but news reaches stock prices within minutes, and a benchmark that replays headlines at their publication time finds no alpha in trading on them. Money can then remain in two places, before news whose date is known, such as earnings announcements, and after bad news, if the market's fall w",
-    "source": "arXiv cs.AI",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-18"
-  },
-  {
     "title": "RAG in a Trenchcoat: When Minimal Memory Is Enough for Agentic Systems, and When It Isn't",
     "link": "https://arxiv.org/abs/2611.22179",
     "publishedAt": "Wed, 18 Nov 2026 00:00:00 -0500",
@@ -4897,5 +4808,89 @@
     ],
     "status": "needs-review",
     "fetchedAt": "2026-12-01"
+  },
+  {
+    "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+    "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+    "publishedAt": "Wed, 02 Dec 2026 19:29:16 +0000",
+    "excerpt": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+    "source": "TechCrunch AI",
+    "matchedKeywords": [
+      "harness"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-03"
+  },
+  {
+    "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+    "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+    "publishedAt": "Wed, 02 Dec 2026 17:02:00 +0000",
+    "excerpt": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+    "source": "TechCrunch AI",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-03"
+  },
+  {
+    "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+    "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+    "publishedAt": "Wed, 02 Dec 2026 14:35:00 +0000",
+    "excerpt": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
+    "source": "TechCrunch AI",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-03"
+  },
+  {
+    "title": "Sequoia, Index, and Bessemer back Ora&#8217;s $75M bet to make the web ready for AI agents",
+    "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+    "publishedAt": "Wed, 02 Dec 2026 13:00:00 +0000",
+    "excerpt": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
+    "source": "TechCrunch AI",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-03"
+  },
+  {
+    "title": "OpenAI just dropped the cost of Dots by $80 a month",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+    "publishedAt": "2026-12-02T09:30:00-05:00",
+    "excerpt": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users. Dots are also coming to the European Economic Area, the [&#8230;]",
+    "source": "The Verge AI",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-03"
+  },
+  {
+    "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+    "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+    "publishedAt": "2026-12-01T15:45:10-05:00",
+    "excerpt": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to \"fundamentally shift the perception of Google Search [&#8230;]",
+    "source": "The Verge AI",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-03"
+  },
+  {
+    "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+    "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+    "publishedAt": "Tue, 01 Dec 2026 22:23:50 +0000",
+    "excerpt": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” [&#8230;]",
+    "source": "NVIDIA Blog",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-03"
   }
 ]
