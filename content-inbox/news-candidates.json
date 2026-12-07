@@ -1,32 +1,5 @@
 [
   {
-    "title": "Beyond Corpus-Driven Imitation: Evolving Musical Mindsets in the Agentic Orchestra via Quantum Reinforcement Learning",
-    "link": "https://arxiv.org/abs/2611.24290",
-    "publishedAt": "Fri, 20 Nov 2026 00:00:00 -0500",
-    "excerpt": "arXiv:2611.24290v1 Announce Type: new Abstract: This paper presents a framework for computer-aided music composition and performance based on quantum reinforcement learning and multi-agent interaction. We introduce the agentic orchestra, where musical agents evolve distinct mindsets through trial-and-error engagement with a musical environment, rather than through training on large datasets. The a",
-    "source": "arXiv cs.AI",
-    "matchedKeywords": [
-      "agent",
-      "agentic",
-      "multi-agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-20"
-  },
-  {
-    "title": "KnowledgeClaw: Towards Agentic Knowledge Engineering via Omnimodal Hypergraphs",
-    "link": "https://arxiv.org/abs/2611.24294",
-    "publishedAt": "Fri, 20 Nov 2026 00:00:00 -0500",
-    "excerpt": "arXiv:2611.24294v1 Announce Type: new Abstract: Knowledge engineering (KE) turns raw files into a reasoning-ready knowledge base, a task now within reach of LLM agents. KE has progressed from chunk and graph retrieval-augmented generation (RAG) to memory agents, agentic KE and multimodal KE. However, a live knowledge base needs omnimodality, a closed-loop lifecycle and multi-granular application a",
-    "source": "arXiv cs.AI",
-    "matchedKeywords": [
-      "agent",
-      "agentic"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-20"
-  },
-  {
     "title": "Cogent and OpenAI build cyber defense factories for enterprises",
     "link": "https://openai.com/index/cogent-security",
     "publishedAt": "Tue, 10 Nov 2026 00:00:00 GMT",
@@ -4889,5 +4862,30 @@
     ],
     "status": "needs-review",
     "fetchedAt": "2026-12-06"
+  },
+  {
+    "title": "Apple could build an App Store for AI agents",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+    "publishedAt": "2026-12-06T14:11:59-05:00",
+    "excerpt": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling [&#8230;]",
+    "source": "The Verge AI",
+    "matchedKeywords": [
+      "agent",
+      "agentic"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-07"
+  },
+  {
+    "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+    "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+    "publishedAt": "2026-12-06T21:40:29+00:00",
+    "excerpt": "<p><strong><a href=\"https://www.youtube.com/watch?v=nOL3aDkAjZg\">Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)</a></strong></p> Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases.</p> <p>In this video demo I use Datasette Ap",
+    "source": "Simon Willison",
+    "matchedKeywords": [
+      "sandbox"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-07"
   }
 ]
