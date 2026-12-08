@@ -1,42 +1,5 @@
 [
   {
-    "title": "Cogent and OpenAI build cyber defense factories for enterprises",
-    "link": "https://openai.com/index/cogent-security",
-    "publishedAt": "Tue, 10 Nov 2026 00:00:00 GMT",
-    "excerpt": "Cogent combines OpenAI models with enterprise context to help automatically remediate vulnerabilities with agents.",
-    "source": "OpenAI",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-21"
-  },
-  {
-    "title": "Signal is blocking Gemini and Siri AI from reading your screen",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app",
-    "publishedAt": "2026-11-20T07:30:47-05:00",
-    "excerpt": "Signal is restricting the ability to take screenshots on Android and iOS devices in an effort to prevent AI agents from reading users' messages and other data. The agentic AI capabilities built into operating systems that analyze on-screen information to learn more about the user are \"undermining Signal's ability to independently guarantee privacy,\" Signal president [&#8230;]",
-    "source": "The Verge AI",
-    "matchedKeywords": [
-      "agent",
-      "agentic"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-21"
-  },
-  {
-    "title": "Show HN: ClawVet – Offline AST scanner and rug-pull diff for AI agent skills",
-    "link": "https://clawvet.vercel.app/",
-    "publishedAt": "Sat, 21 Nov 2026 09:40:06 +0000",
-    "excerpt": "Article URL: https://clawvet.vercel.app/ Comments URL: https://news.ycombinator.com/item?id=50587571 Points: 1 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-21"
-  },
-  {
     "title": "ClawDOS – An AI coding agent for DOS",
     "link": "http://ricapar.net/ClawDOS/",
     "publishedAt": "Sat, 21 Nov 2026 05:38:01 +0000",
@@ -4887,5 +4850,41 @@
     ],
     "status": "needs-review",
     "fetchedAt": "2026-12-07"
+  },
+  {
+    "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+    "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+    "publishedAt": "Tue, 08 Dec 2026 11:00:00 +0000",
+    "excerpt": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+    "source": "TechCrunch AI",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-08"
+  },
+  {
+    "title": "Instinct and DoorDash team up for agent-led deliveries",
+    "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+    "publishedAt": "Mon, 07 Dec 2026 23:21:34 +0000",
+    "excerpt": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+    "source": "TechCrunch AI",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-08"
+  },
+  {
+    "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+    "publishedAt": "2026-12-07T13:26:12-05:00",
+    "excerpt": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, [&#8230;]",
+    "source": "The Verge AI",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-08"
   }
 ]

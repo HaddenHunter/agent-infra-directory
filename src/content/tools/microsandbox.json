@@ -12,8 +12,8 @@
   "updatedDate": "2026-10-04",
   "caveat": "Labelled beta/experimental at verification time.",
   "caveatZh": "核验时标注为 beta/experimental 阶段。",
-  "stars": 9343,
-  "starsAsOf": "2026-12-07",
+  "stars": 9355,
+  "starsAsOf": "2026-12-08",
   "language": "Rust",
-  "lastPush": "2026-12-07"
+  "lastPush": "2026-12-08"
 }
