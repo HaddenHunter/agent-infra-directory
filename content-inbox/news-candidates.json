@@ -1,17 +1,5 @@
 [
   {
-    "title": "Uber Evals 1M Agent Skill Invocations a Month",
-    "link": "https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/",
-    "publishedAt": "Thu, 26 Nov 2026 00:32:59 +0000",
-    "excerpt": "Article URL: https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/ Comments URL: https://news.ycombinator.com/item?id=50649769 Points: 2 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-11-26"
-  },
-  {
     "title": "Agent Security Shouldn't Be Compromised",
     "link": "https://quaspar.com/resources/agentic-ai-security",
     "publishedAt": "Wed, 25 Nov 2026 22:35:52 +0000",
@@ -4904,5 +4892,17 @@
     ],
     "status": "needs-review",
     "fetchedAt": "2026-12-12"
+  },
+  {
+    "title": "Researchers derailed AI cyberattacks with video games",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "publishedAt": "2026-12-12T14:13:02-05:00",
+    "excerpt": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, [&#8230;]",
+    "source": "The Verge AI",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-13"
   }
 ]
