@@ -1,17 +1,5 @@
 [
   {
-    "title": "AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs",
-    "link": "https://arxiv.org/abs/2612.03065",
-    "publishedAt": "Thu, 03 Dec 2026 00:00:00 -0500",
-    "excerpt": "arXiv:2612.03065v1 Announce Type: new Abstract: We introduce a task construction method for evaluating coding agents on full-lifecycle LLM infrastructure engineering. Each task fixes the model workload, required computation, state transitions, and performance objectives while leaving implementation choices open. Using this method, we construct AscendInfraBench: 24 tasks on Ascend NPUs across Pre-T",
-    "source": "arXiv cs.AI",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-12-04"
-  },
-  {
     "title": "From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning",
     "link": "https://arxiv.org/abs/2612.03069",
     "publishedAt": "Thu, 03 Dec 2026 00:00:00 -0500",
@@ -4903,5 +4891,17 @@
     ],
     "status": "needs-review",
     "fetchedAt": "2026-12-19"
+  },
+  {
+    "title": "The year AI got better, and the backlash got worse",
+    "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+    "publishedAt": "2026-12-19T10:00:00-05:00",
+    "excerpt": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got [&#8230;]",
+    "source": "The Verge AI",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-20"
   }
 ]
