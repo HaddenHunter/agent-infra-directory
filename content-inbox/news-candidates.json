@@ -1,53 +1,5 @@
 [
   {
-    "title": "We Store Our Agent's Knowledge in Markdown and Git on Purpose",
-    "link": "https://www.abundanceai.com/insights/agent-knowledge-in-markdown-and-git/",
-    "publishedAt": "Fri, 04 Dec 2026 22:44:40 +0000",
-    "excerpt": "Article URL: https://www.abundanceai.com/insights/agent-knowledge-in-markdown-and-git/ Comments URL: https://news.ycombinator.com/item?id=50767953 Points: 2 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-12-05"
-  },
-  {
-    "title": "An ESP32 board that lets an AI agent drive your own iPhone (BLE HID and AirPlay)",
-    "link": "https://www.attentionagi.com/text",
-    "publishedAt": "Fri, 04 Dec 2026 22:25:58 +0000",
-    "excerpt": "Article URL: https://www.attentionagi.com/text Comments URL: https://news.ycombinator.com/item?id=50767767 Points: 1 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-12-05"
-  },
-  {
-    "title": "Show HN: Stk, an agent-native web framework with a built-in verification loop",
-    "link": "https://stkit.dev/",
-    "publishedAt": "Fri, 04 Dec 2026 21:34:41 +0000",
-    "excerpt": "Article URL: https://stkit.dev/ Comments URL: https://news.ycombinator.com/item?id=50767221 Points: 1 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-12-05"
-  },
-  {
-    "title": "Twin – macOS VMs on Apple Silicon your agent can see, click and record",
-    "link": "https://github.com/localixai/localix-twin",
-    "publishedAt": "Fri, 04 Dec 2026 21:17:46 +0000",
-    "excerpt": "Article URL: https://github.com/localixai/localix-twin Comments URL: https://news.ycombinator.com/item?id=50766992 Points: 2 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-12-05"
-  },
-  {
     "title": "Adding an agent to your podcast routine with webhooks and WebMCP",
     "link": "https://docs.wherever.audio/posts/agents-podcast-routine/",
     "publishedAt": "Fri, 04 Dec 2026 20:00:52 +0000",
@@ -4901,5 +4853,53 @@
     ],
     "status": "needs-review",
     "fetchedAt": "2026-12-22"
+  },
+  {
+    "title": "AI agents are asking questions about their consciousness",
+    "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+    "publishedAt": "Tue, 22 Dec 2026 20:43:51 +0000",
+    "excerpt": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+    "source": "TechCrunch AI",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-23"
+  },
+  {
+    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+    "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+    "publishedAt": "Tue, 22 Dec 2026 16:41:50 +0000",
+    "excerpt": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+    "source": "TechCrunch AI",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-23"
+  },
+  {
+    "title": "Have your Muse talk to my Muse, and we&#8217;ll get something on the calendar",
+    "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+    "publishedAt": "Tue, 22 Dec 2026 15:45:15 +0000",
+    "excerpt": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+    "source": "TechCrunch AI",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-23"
+  },
+  {
+    "title": "Meta Muses can now talk to each other",
+    "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+    "publishedAt": "2026-12-22T05:41:22-05:00",
+    "excerpt": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page [&#8230;]",
+    "source": "The Verge AI",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-23"
   }
 ]
