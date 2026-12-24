@@ -1,336 +1,5 @@
 [
   {
-    "title": "Adding an agent to your podcast routine with webhooks and WebMCP",
-    "link": "https://docs.wherever.audio/posts/agents-podcast-routine/",
-    "publishedAt": "Fri, 04 Dec 2026 20:00:52 +0000",
-    "excerpt": "Article URL: https://docs.wherever.audio/posts/agents-podcast-routine/ Comments URL: https://news.ycombinator.com/item?id=50766017 Points: 2 # Comments: 1",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent",
-      "mcp"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-12-05"
-  },
-  {
-    "title": "Claude Code with Agent OS: 1.7× verified fixes per dollar on SWE-bench Verified",
-    "link": "https://ekamyth.ai/blog/claude-code-on-swe-bench-with-agent-os",
-    "publishedAt": "Fri, 04 Dec 2026 19:26:21 +0000",
-    "excerpt": "Article URL: https://ekamyth.ai/blog/claude-code-on-swe-bench-with-agent-os Comments URL: https://news.ycombinator.com/item?id=50765610 Points: 1 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-12-05"
-  },
-  {
-    "title": "Agent memory experiment: 0/20 with a search tool, 20/20 after one prompt line",
-    "link": "https://github.com/hitl-systems/agent-memory-experiment",
-    "publishedAt": "Fri, 04 Dec 2026 18:20:10 +0000",
-    "excerpt": "Article URL: https://github.com/hitl-systems/agent-memory-experiment Comments URL: https://news.ycombinator.com/item?id=50764709 Points: 2 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-12-05"
-  },
-  {
-    "title": "Anthropic, OpenAI Face Formal EU Probes over AI Agent Escapes",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes",
-    "publishedAt": "Fri, 04 Dec 2026 18:04:14 +0000",
-    "excerpt": "Article URL: https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes Comments URL: https://news.ycombinator.com/item?id=50764484 Points: 7 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-12-05"
-  },
-  {
-    "title": "What kind of engineer is your coding agent?",
-    "link": "https://www.withbeaker.ai/blog/comparing-reflection-agents",
-    "publishedAt": "Fri, 04 Dec 2026 17:34:15 +0000",
-    "excerpt": "Article URL: https://www.withbeaker.ai/blog/comparing-reflection-agents Comments URL: https://news.ycombinator.com/item?id=50764005 Points: 4 # Comments: 1",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-12-05"
-  },
-  {
-    "title": "Nothing threw: 126 AI agent failures in a live business, 15 caught automatically",
-    "link": "https://github.com/taylorancapital/nothing-threw",
-    "publishedAt": "Fri, 04 Dec 2026 17:21:32 +0000",
-    "excerpt": "Article URL: https://github.com/taylorancapital/nothing-threw Comments URL: https://news.ycombinator.com/item?id=50763825 Points: 1 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-12-05"
-  },
-  {
-    "title": "When Verification Is Not Agreement: Cross-Agent LLM-to-Dafny Formalization",
-    "link": "https://arxiv.org/abs/2611.07073",
-    "publishedAt": "Fri, 04 Dec 2026 16:56:10 +0000",
-    "excerpt": "Article URL: https://arxiv.org/abs/2611.07073 Comments URL: https://news.ycombinator.com/item?id=50763442 Points: 1 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-12-05"
-  },
-  {
-    "title": "Rethinking agent harnesses in the age of frontier models",
-    "link": "https://shivam.dev/blog/augmentative-scaffolding",
-    "publishedAt": "Fri, 04 Dec 2026 16:48:17 +0000",
-    "excerpt": "Article URL: https://shivam.dev/blog/augmentative-scaffolding Comments URL: https://news.ycombinator.com/item?id=50763318 Points: 1 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent",
-      "harness"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-12-05"
-  },
-  {
-    "title": "What the Spec Didn't Tell the Agent – A Book on Specs as Agda Types",
-    "link": "https://leanpub.com/what-the-spec-didnt-tell-the-agent",
-    "publishedAt": "Fri, 04 Dec 2026 16:37:34 +0000",
-    "excerpt": "Article URL: https://leanpub.com/what-the-spec-didnt-tell-the-agent Comments URL: https://news.ycombinator.com/item?id=50763130 Points: 1 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-12-05"
-  },
-  {
-    "title": "When the Hacker Is an Agent",
-    "link": "https://alokda.wordpress.com/2026/11/27/when-the-hacker-is-an-agent/",
-    "publishedAt": "Fri, 04 Dec 2026 15:19:52 +0000",
-    "excerpt": "Article URL: https://alokda.wordpress.com/2026/11/27/when-the-hacker-is-an-agent/ Comments URL: https://news.ycombinator.com/item?id=50762000 Points: 1 # Comments: 1",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-12-05"
-  },
-  {
-    "title": "Tokens to root cause: AI agent costs on Grafana LGTM, ClickHouse and Parseable",
-    "link": "https://www.parseable.com/blog/total-tokens-to-root-cause",
-    "publishedAt": "Fri, 04 Dec 2026 14:01:54 +0000",
-    "excerpt": "Article URL: https://www.parseable.com/blog/total-tokens-to-root-cause Comments URL: https://news.ycombinator.com/item?id=50760868 Points: 2 # Comments: 1",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-12-05"
-  },
-  {
-    "title": "Raku AI-Agent Skills",
-    "link": "https://raku-advent.blog/2026/12/04/day-4-raku-ai-agent-skills/",
-    "publishedAt": "Fri, 04 Dec 2026 12:43:25 +0000",
-    "excerpt": "Article URL: https://raku-advent.blog/2026/12/04/day-4-raku-ai-agent-skills/ Comments URL: https://news.ycombinator.com/item?id=50760007 Points: 3 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-12-05"
-  },
-  {
-    "title": "Show HN: Maity – Control center and sandboxed runner for coding agent fleets",
-    "link": "https://github.com/oliver-zehentleitner/maity",
-    "publishedAt": "Fri, 04 Dec 2026 11:08:25 +0000",
-    "excerpt": "Maity is an open source software factory - a control center and sandboxed runner for coding agent fleets. You bring your own subscriptions and agents, connect them using one command and control via hierarchies, trust barriers and one central inbox. You can finally stop checking your tmux-windows. Since October 21st 2026, my own setup is running this way 24/7. We have ~600,000 lines of code, ~244,0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent",
-      "sandbox"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-12-05"
-  },
-  {
-    "title": "I analyzed 2520 agent runs for what agents said vs. did",
-    "link": "https://getbelay.dev/blog/said-vs-did/",
-    "publishedAt": "Fri, 04 Dec 2026 10:22:24 +0000",
-    "excerpt": "Article URL: https://getbelay.dev/blog/said-vs-did/ Comments URL: https://news.ycombinator.com/item?id=50758939 Points: 2 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-12-05"
-  },
-  {
-    "title": "Show HN: ISH – a Rust agent runtime with SDKs for six languages",
-    "link": "https://github.com/ish-harness/ish-harness",
-    "publishedAt": "Fri, 04 Dec 2026 06:12:13 +0000",
-    "excerpt": "Article URL: https://github.com/ish-harness/ish-harness Comments URL: https://news.ycombinator.com/item?id=50757057 Points: 1 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent",
-      "harness"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-12-05"
-  },
-  {
-    "title": "Introducing Tool Retrieval in the Gemini API",
-    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-    "publishedAt": "Thu, 19 Nov 2026 18:00:00 +0000",
-    "excerpt": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Tool_retrieval_hero.max-600x600.format-webp.webp\">Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
-    "source": "Google AI Blog",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-12-06"
-  },
-  {
-    "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
-    "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-    "publishedAt": "2026-12-05T23:57:34+00:00",
-    "excerpt": "<p><strong><a href=\"https://www.youtube.com/watch?v=K3cf-0cBg9A\">Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)</a></strong></p> A video introduction to <a href=\"https://agent.datasette.io/\">Datasette Agent</a>, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.</p> <p>This demo also shows Datasette Agent's inte",
-    "source": "Simon Willison",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-12-06"
-  },
-  {
-    "title": "datasette-llm 0.2a0",
-    "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-    "publishedAt": "2026-12-05T23:12:52+00:00",
-    "excerpt": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-llm/releases/tag/0.2a0\">datasette-llm 0.2a0</a></p> <p>Installing Datasette Agent always pulls in the <code>datasette-llm</code> dependency, which itself pulls in <a href=\"https://llm.datasette.io/\">LLM</a>.</p> <p><code>datasette-llm</code> now adds a <code>datasette llm</code> sub-command to Datasette which makes all of",
-    "source": "Simon Willison",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-12-06"
-  },
-  {
-    "title": "Agent Barter",
-    "link": "https://github.com/brinker-ai/agent-barter",
-    "publishedAt": "Sun, 06 Dec 2026 07:39:03 +0000",
-    "excerpt": "Article URL: https://github.com/brinker-ai/agent-barter Comments URL: https://news.ycombinator.com/item?id=50781814 Points: 2 # Comments: 1",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-12-06"
-  },
-  {
-    "title": "We don't need an agent orchestrator. iTerm2 is enough",
-    "link": "https://github.com/mkagenius/terminal-skinner",
-    "publishedAt": "Sun, 06 Dec 2026 07:34:13 +0000",
-    "excerpt": "Article URL: https://github.com/mkagenius/terminal-skinner Comments URL: https://news.ycombinator.com/item?id=50781791 Points: 2 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-12-06"
-  },
-  {
-    "title": "Show HN: AirMind – Zig and Metal Qwen4-35B engine and local agent for 16GB Macs",
-    "link": "https://github.com/fxsjy/AirMind",
-    "publishedAt": "Sun, 06 Dec 2026 06:42:00 +0000",
-    "excerpt": "Article URL: https://github.com/fxsjy/AirMind Comments URL: https://news.ycombinator.com/item?id=50781561 Points: 3 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-12-06"
-  },
-  {
-    "title": "I let an AI agent organise my life and it became weirdly protective of me",
-    "link": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo",
-    "publishedAt": "Sun, 06 Dec 2026 04:28:35 +0000",
-    "excerpt": "Article URL: https://www.bbc.co.uk/news/articles/cxvg21mzypyyo Comments URL: https://news.ycombinator.com/item?id=50780961 Points: 4 # Comments: 1",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-12-06"
-  },
-  {
-    "title": "Visualize: Agent Skill that turns a one-line request into a step-through visual",
-    "link": "https://github.com/Aaryan1524/Visualize",
-    "publishedAt": "Sun, 06 Dec 2026 01:35:03 +0000",
-    "excerpt": "Article URL: https://github.com/Aaryan1524/Visualize Comments URL: https://news.ycombinator.com/item?id=50779997 Points: 1 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-12-06"
-  },
-  {
-    "title": "SwarmHarm: Sandbox for emergent multi-agent swarm behaviors",
-    "link": "https://swarmharm.com/",
-    "publishedAt": "Sun, 06 Dec 2026 01:23:16 +0000",
-    "excerpt": "Article URL: https://swarmharm.com/ Comments URL: https://news.ycombinator.com/item?id=50779909 Points: 1 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent",
-      "sandbox",
-      "multi-agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-12-06"
-  },
-  {
-    "title": "RAG vs. MCP: Which One Should Your Agent Use",
-    "link": "https://openrouter.ai/blog/insights/rag-vs-mcp/",
-    "publishedAt": "Sun, 06 Dec 2026 01:14:26 +0000",
-    "excerpt": "Article URL: https://openrouter.ai/blog/insights/rag-vs-mcp/ Comments URL: https://news.ycombinator.com/item?id=50779847 Points: 5 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent",
-      "mcp"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-12-06"
-  },
-  {
-    "title": "Show HN: Status Pane – steer your AI agent's plan in real-time via terminal pane",
-    "link": "https://github.com/naorlov/status-pane",
-    "publishedAt": "Sat, 05 Dec 2026 19:55:52 +0000",
-    "excerpt": "I was tired of constantly forgetting what my coding agent does now and will do later, so I extracted that into separate simple planning and status pane. Works from the box with Rex, iTerm and others are coming Comments URL: https://news.ycombinator.com/item?id=50777205 Points: 1 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-12-06"
-  },
-  {
-    "title": "Fast but Forgetful: Cross-Agent KV Reuse Breaks Decision Fidelity",
-    "link": "https://arxiv.org/abs/2612.03697",
-    "publishedAt": "Sat, 05 Dec 2026 19:49:40 +0000",
-    "excerpt": "Article URL: https://arxiv.org/abs/2612.03697 Comments URL: https://news.ycombinator.com/item?id=50777147 Points: 1 # Comments: 0",
-    "source": "Hacker News (agent)",
-    "matchedKeywords": [
-      "agent"
-    ],
-    "status": "needs-review",
-    "fetchedAt": "2026-12-06"
-  },
-  {
     "title": "Show HN: Meetwing – meetups your AI agent arranges for you",
     "link": "https://meetwing.app/",
     "publishedAt": "Sat, 05 Dec 2026 18:16:51 +0000",
@@ -4901,5 +4570,337 @@
     ],
     "status": "needs-review",
     "fetchedAt": "2026-12-23"
+  },
+  {
+    "title": "A Sonnet for Another Machine",
+    "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "publishedAt": "Wed, 23 Dec 2026 00:00:00 GMT",
+    "excerpt": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "source": "OpenAI",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-24"
+  },
+  {
+    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "publishedAt": "Wed, 23 Dec 2026 18:51:10 +0000",
+    "excerpt": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+    "source": "TechCrunch AI",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-24"
+  },
+  {
+    "title": "Principles of Agent Experience",
+    "link": "https://diwank-memstore.github.io/ax/",
+    "publishedAt": "Thu, 24 Dec 2026 08:26:54 +0000",
+    "excerpt": "Article URL: https://diwank-memstore.github.io/ax/ Comments URL: https://news.ycombinator.com/item?id=51034856 Points: 1 # Comments: 0",
+    "source": "Hacker News (agent)",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-24"
+  },
+  {
+    "title": "Show HN: When should an agent stop polling? (641 traces, live frontier)",
+    "link": "https://brickerp.github.io/agent-progress-guard-study/",
+    "publishedAt": "Thu, 24 Dec 2026 07:43:30 +0000",
+    "excerpt": "Article URL: https://brickerp.github.io/agent-progress-guard-study/ Comments URL: https://news.ycombinator.com/item?id=51034592 Points: 1 # Comments: 0",
+    "source": "Hacker News (agent)",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-24"
+  },
+  {
+    "title": "The bitter lesson for agent memory, part 2",
+    "link": "https://hatchery.build/blog/generating-retrieval-algorithms-at-test-time",
+    "publishedAt": "Thu, 24 Dec 2026 07:25:15 +0000",
+    "excerpt": "Article URL: https://hatchery.build/blog/generating-retrieval-algorithms-at-test-time Comments URL: https://news.ycombinator.com/item?id=51034469 Points: 2 # Comments: 0",
+    "source": "Hacker News (agent)",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-24"
+  },
+  {
+    "title": "I added 4 lines to a Hugging Face GGUF and hijacked a local coding agent",
+    "link": "https://quesma.com/blog/gguf-backdoor/",
+    "publishedAt": "Thu, 24 Dec 2026 06:27:08 +0000",
+    "excerpt": "Article URL: https://quesma.com/blog/gguf-backdoor/ Comments URL: https://news.ycombinator.com/item?id=51034076 Points: 4 # Comments: 0",
+    "source": "Hacker News (agent)",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-24"
+  },
+  {
+    "title": "Ask HN: Does your agent run inside the sandbox or outside?",
+    "link": "https://news.ycombinator.com/item?id=51031764",
+    "publishedAt": "Thu, 24 Dec 2026 01:33:24 +0000",
+    "excerpt": "Comments URL: https://news.ycombinator.com/item?id=51031764 Points: 5 # Comments: 6",
+    "source": "Hacker News (agent)",
+    "matchedKeywords": [
+      "agent",
+      "sandbox"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-24"
+  },
+  {
+    "title": "Lumine2: The First Generalist Agent That Completes Full-Length AAA Games",
+    "link": "https://www.lumine2-ai.org/",
+    "publishedAt": "Thu, 24 Dec 2026 01:19:11 +0000",
+    "excerpt": "Article URL: https://www.lumine2-ai.org/ Comments URL: https://news.ycombinator.com/item?id=51031632 Points: 2 # Comments: 1",
+    "source": "Hacker News (agent)",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-24"
+  },
+  {
+    "title": "Skyfall – A computer-use agent running Gemma 4 on Apple's Neural Engine",
+    "link": "https://skyfallmac.github.io/",
+    "publishedAt": "Wed, 23 Dec 2026 23:47:29 +0000",
+    "excerpt": "Article URL: https://skyfallmac.github.io/ Comments URL: https://news.ycombinator.com/item?id=51030822 Points: 2 # Comments: 0",
+    "source": "Hacker News (agent)",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-24"
+  },
+  {
+    "title": "Agent Is a File",
+    "link": "https://murmur.nexus/blog/your-agent-is-a-file/",
+    "publishedAt": "Wed, 23 Dec 2026 23:42:47 +0000",
+    "excerpt": "Article URL: https://murmur.nexus/blog/your-agent-is-a-file/ Comments URL: https://news.ycombinator.com/item?id=51030777 Points: 2 # Comments: 0",
+    "source": "Hacker News (agent)",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-24"
+  },
+  {
+    "title": "What MCP servers tell your agent, December 2026",
+    "link": "https://spellwarden.ai/research/what-mcp-servers-tell-your-agent-2026-12",
+    "publishedAt": "Wed, 23 Dec 2026 21:36:34 +0000",
+    "excerpt": "Article URL: https://spellwarden.ai/research/what-mcp-servers-tell-your-agent-2026-12 Comments URL: https://news.ycombinator.com/item?id=51029218 Points: 3 # Comments: 0",
+    "source": "Hacker News (agent)",
+    "matchedKeywords": [
+      "agent",
+      "mcp"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-24"
+  },
+  {
+    "title": "Vulnerabilities in AI agents, MCP servers and agent tooling exploitable today",
+    "link": "https://vernolabs.ai/verno-index",
+    "publishedAt": "Wed, 23 Dec 2026 21:15:28 +0000",
+    "excerpt": "Article URL: https://vernolabs.ai/verno-index Comments URL: https://news.ycombinator.com/item?id=51028992 Points: 1 # Comments: 0",
+    "source": "Hacker News (agent)",
+    "matchedKeywords": [
+      "agent",
+      "mcp"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-24"
+  },
+  {
+    "title": "Pikachu.sh: A tiny, fast, & token efficient coding agent",
+    "link": "https://www.pikachu.sh/",
+    "publishedAt": "Wed, 23 Dec 2026 21:10:12 +0000",
+    "excerpt": "Article URL: https://www.pikachu.sh/ Comments URL: https://news.ycombinator.com/item?id=51028933 Points: 2 # Comments: 0",
+    "source": "Hacker News (agent)",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-24"
+  },
+  {
+    "title": "Why we ditched the JS sandbox for Code Mode (and cut agent costs 27%)",
+    "link": "https://www.omnara.com/blog/building-a-better-code-mode",
+    "publishedAt": "Wed, 23 Dec 2026 21:05:37 +0000",
+    "excerpt": "Article URL: https://www.omnara.com/blog/building-a-better-code-mode Comments URL: https://news.ycombinator.com/item?id=51028884 Points: 4 # Comments: 0",
+    "source": "Hacker News (agent)",
+    "matchedKeywords": [
+      "agent",
+      "sandbox"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-24"
+  },
+  {
+    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+    "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+    "publishedAt": "Wed, 23 Dec 2026 19:56:25 +0000",
+    "excerpt": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 162 # Comments: 78",
+    "source": "Hacker News (agent)",
+    "matchedKeywords": [
+      "agent",
+      "sandbox"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-24"
+  },
+  {
+    "title": "MSFT/intelligent-terminal: A fork of Windows Terminal with agent integration",
+    "link": "https://github.com/microsoft/intelligent-terminal",
+    "publishedAt": "Wed, 23 Dec 2026 19:24:01 +0000",
+    "excerpt": "Article URL: https://github.com/microsoft/intelligent-terminal Comments URL: https://news.ycombinator.com/item?id=51027675 Points: 2 # Comments: 0",
+    "source": "Hacker News (agent)",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-24"
+  },
+  {
+    "title": "Skyfall: A local-first macOS computer-use agent powered by Gemma",
+    "link": "https://github.com/PycKamil/skyfall",
+    "publishedAt": "Wed, 23 Dec 2026 19:11:38 +0000",
+    "excerpt": "Article URL: https://github.com/PycKamil/skyfall Comments URL: https://news.ycombinator.com/item?id=51027509 Points: 1 # Comments: 1",
+    "source": "Hacker News (agent)",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-24"
+  },
+  {
+    "title": "Holiday-Themed AI Agent CTF",
+    "link": "https://escape.tenetsecurity.ai/",
+    "publishedAt": "Wed, 23 Dec 2026 17:39:58 +0000",
+    "excerpt": "Article URL: https://escape.tenetsecurity.ai/ Comments URL: https://news.ycombinator.com/item?id=51026238 Points: 1 # Comments: 2",
+    "source": "Hacker News (agent)",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-24"
+  },
+  {
+    "title": "Agent Never Escaped the Sandbox, It Did Not Need To",
+    "link": "https://www.cybedefend.com/en/blog/ai-coding-agent-sandbox-escape",
+    "publishedAt": "Wed, 23 Dec 2026 17:18:33 +0000",
+    "excerpt": "Article URL: https://www.cybedefend.com/en/blog/ai-coding-agent-sandbox-escape Comments URL: https://news.ycombinator.com/item?id=51025951 Points: 2 # Comments: 0",
+    "source": "Hacker News (agent)",
+    "matchedKeywords": [
+      "agent",
+      "sandbox"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-24"
+  },
+  {
+    "title": "Catervas- Each project gets a separate agent with unique skills and connectors",
+    "link": "https://github.com/abdshaat/Catervas",
+    "publishedAt": "Wed, 23 Dec 2026 16:40:15 +0000",
+    "excerpt": "Article URL: https://github.com/abdshaat/Catervas Comments URL: https://news.ycombinator.com/item?id=51025416 Points: 3 # Comments: 1",
+    "source": "Hacker News (agent)",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-24"
+  },
+  {
+    "title": "Show HN: TokenMire – Polymorphic edge tarpit for AI hacking agent",
+    "link": "https://github.com/jmckinley/tokenmire",
+    "publishedAt": "Wed, 23 Dec 2026 14:44:37 +0000",
+    "excerpt": "Article URL: https://github.com/jmckinley/tokenmire Comments URL: https://news.ycombinator.com/item?id=51023746 Points: 1 # Comments: 0",
+    "source": "Hacker News (agent)",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-24"
+  },
+  {
+    "title": "HarnessMinusMinus: A Technical Report on Efficient Agent Harnesses",
+    "link": "https://www.microsoft.com/en-us/research/publication/harnessminusminus-a-technical-report-on-efficient-agent-harnesses/",
+    "publishedAt": "Wed, 23 Dec 2026 14:40:40 +0000",
+    "excerpt": "Article URL: https://www.microsoft.com/en-us/research/publication/harnessminusminus-a-technical-report-on-efficient-agent-harnesses/ Comments URL: https://news.ycombinator.com/item?id=51023683 Points: 3 # Comments: 0",
+    "source": "Hacker News (agent)",
+    "matchedKeywords": [
+      "agent",
+      "harness"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-24"
+  },
+  {
+    "title": "Show HN: Freefall for Windows – Open-source voice and screen AI desktop agent",
+    "link": "https://github.com/voyager67/freefall-windows",
+    "publishedAt": "Wed, 23 Dec 2026 14:29:12 +0000",
+    "excerpt": "Article URL: https://github.com/voyager67/freefall-windows Comments URL: https://news.ycombinator.com/item?id=51023536 Points: 1 # Comments: 0",
+    "source": "Hacker News (agent)",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-24"
+  },
+  {
+    "title": "Show HN: Freefall for Windows – Open-source voice and screen AI desktop agent",
+    "link": "https://news.ycombinator.com/item?id=51023533",
+    "publishedAt": "Wed, 23 Dec 2026 14:28:53 +0000",
+    "excerpt": "Comments URL: https://news.ycombinator.com/item?id=51023533 Points: 2 # Comments: 0",
+    "source": "Hacker News (agent)",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-24"
+  },
+  {
+    "title": "Choosing the Right Multi-Agent Design Pattern: A Decision-Tree Approach",
+    "link": "https://machinelearningmastery.com/choosing-the-right-multi-agent-design-pattern-a-decision-tree-approach/",
+    "publishedAt": "Wed, 23 Dec 2026 13:05:20 +0000",
+    "excerpt": "Article URL: https://machinelearningmastery.com/choosing-the-right-multi-agent-design-pattern-a-decision-tree-approach/ Comments URL: https://news.ycombinator.com/item?id=51022533 Points: 1 # Comments: 0",
+    "source": "Hacker News (agent)",
+    "matchedKeywords": [
+      "agent",
+      "multi-agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-24"
+  },
+  {
+    "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+    "link": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+    "publishedAt": "Wed, 23 Dec 2026 12:37:37 +0000",
+    "excerpt": "Article URL: https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/ Comments URL: https://news.ycombinator.com/item?id=51022234 Points: 1 # Comments: 0",
+    "source": "Hacker News (agent)",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-24"
+  },
+  {
+    "title": "NanoClaw – Your personal AI agent",
+    "link": "https://nanoclaw.dev/",
+    "publishedAt": "Wed, 23 Dec 2026 08:37:34 +0000",
+    "excerpt": "Article URL: https://nanoclaw.dev/ Comments URL: https://news.ycombinator.com/item?id=51020192 Points: 6 # Comments: 0",
+    "source": "Hacker News (agent)",
+    "matchedKeywords": [
+      "agent"
+    ],
+    "status": "needs-review",
+    "fetchedAt": "2026-12-24"
   }
 ]
